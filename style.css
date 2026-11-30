@@ -1,0 +1,25 @@
+@font-face{font-family:Jakarta;src:url(assets/jakarta-regular.ttf);font-weight:400}
+@font-face{font-family:Jakarta;src:url(assets/jakarta-bold.ttf);font-weight:700}
+:root{--bg:#F3F5F1;--surface:#FFFFFF;--text:#14211C;--muted:#52615A;--line:#E3E8E4;--accent:#14543F;--tint:#E3F2EC}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 Jakarta,system-ui,sans-serif}
+.wrap{max-width:880px;margin:0 auto;padding:0 20px}
+header{display:flex;flex-wrap:wrap;align-items:center;gap:12px;padding:20px 0}
+header img{width:44px;height:44px;border-radius:12px}
+header strong{font-size:20px;margin-right:auto}
+a{color:var(--accent);overflow-wrap:anywhere}
+nav a{margin-left:16px;font-weight:700;text-decoration:none}
+nav a:first-child{margin-left:0}
+h1{font-size:clamp(28px,6vw,42px);line-height:1.2;margin:24px 0 12px}
+h2{font-size:22px;margin:40px 0 12px}
+h3{font-size:17px;margin:28px 0 8px}
+.card{background:var(--surface);border-radius:20px;padding:4px 24px 20px;margin:20px 0}
+.note{background:var(--tint);border-radius:16px;padding:14px 18px;font-weight:700}
+.shots{display:flex;gap:14px;overflow-x:auto;padding:8px 0 12px}
+.shots img{width:230px;height:auto;border-radius:18px;flex:none}
+.table{overflow-x:auto}
+table{border-collapse:collapse;width:100%;min-width:520px;font-size:14px}
+th,td{border:1px solid var(--line);padding:10px;text-align:left;vertical-align:top}
+th{background:var(--tint)}
+hr{border:0;border-top:1px solid var(--line);margin:32px 0}
+footer{color:var(--muted);font-size:14px;padding:32px 0 48px}
